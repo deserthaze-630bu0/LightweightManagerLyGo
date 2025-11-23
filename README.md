@@ -1,0 +1,2 @@
+# LightweightManagerLyGo
+Python script
